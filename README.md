@@ -58,3 +58,11 @@ python3 -m ruff check .
 
 The GitHub Actions workflow runs the tests and lint checks on Python 3.10 and
 3.14. This project is licensed under the [MIT License](LICENSE).
+
+## Documentation
+
+- [Wiki](https://github.com/sumoward/customer_invites/wiki) — project notes and AI lessons learned. In-repo seed pages are under [`wiki/`](wiki/Home.md) until published to the GitHub wiki.
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- Licence: MIT — see [`LICENSE`](LICENSE).
